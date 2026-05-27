@@ -1,21 +1,21 @@
-# Python virtual environment
+# Python
 .venv/
+__pycache__/
+*.pyc
 
-# Tooling internal dirs
+# Tooling
 .claude/
+.ipynb_checkpoints/
 
-# Trained model files - too big for GitHub, kept locally
+# Trained model files (large; reproduce by running the notebook)
 *.keras
 *.pkl
 
-# Zipped data archive - raw data lives in data/ folder
+# Archives
 *.zip
 
-# Assignment PDF - not part of submission
-Final Project.pdf
-
-# Jupyter checkpoints
-.ipynb_checkpoints/
+# PDFs
+*.pdf
 
 # OS junk
 .DS_Store
